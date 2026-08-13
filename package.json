@@ -1,0 +1,16 @@
+{
+  "name": "dsh-security-pocs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Proof-of-concept exploits for three security vulnerabilities (plus one chained exploit) in DeepSeek Harness (deepseek-harness 0.1.0-rc.5). All PoCs run on real code paths — no mocks.",
+  "scripts": {
+    "poc:v1": "tsx poc-v1-js-config-exec.ts",
+    "poc:v2": "tsx poc-v2-readonly-reads.ts",
+    "poc:v4": "tsx poc-v4-exec-escape.ts",
+    "poc:v4b": "tsx poc-v4b-exec-escape-to-rce.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}
